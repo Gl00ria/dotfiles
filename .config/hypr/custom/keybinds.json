@@ -971,6 +971,131 @@
           "description": "OpenCode: Leader"
         }
       ]
+    },
+    {
+      "name": "Obsidian",
+      "binds": [
+        {
+          "keys": "CTRL + +",
+          "description": "Obsidian: Zoom In"
+        },
+        {
+          "keys": "CTRL + -",
+          "description": "Obsidian: Zoom Out"
+        },
+        {
+          "keys": "CTRL + 0",
+          "description": "Obsidian: Reset"
+        },
+        {
+          "keys": "F1",
+          "description": "Obsidian: Open Settings"
+        },
+        {
+          "keys": "F2",
+          "description": "Obsidian: Search & Replace"
+        },
+        {
+          "keys": "F3",
+          "description": "Obsidian: Toggle Preview/Source Mode"
+        },
+        {
+          "keys": "F4",
+          "description": "Obsidian: Undo Closed Tabs"
+        },
+        {
+          "keys": "F5",
+          "description": "Obsidian: Toggle Stacked"
+        },
+        {
+          "keys": "CTRL + P",
+          "description": "Obsidian: Command Center"
+        },
+        {
+          "keys": "CTRL + F",
+          "description": "Obsidian: Search 'Omnisearch'"
+        },
+        {
+          "keys": "CTRL + N",
+          "description": "Obsidian: Open/Create Note"
+        },
+        {
+          "keys": "CTRL + L",
+          "description": "Obsidian: GoTo Next Tab"
+        },
+        {
+          "keys": "CTRL + H",
+          "description": "Obsidian: GoTo Previous Tab"
+        },
+        {
+          "keys": "CTRL + SHIFT + L",
+          "description": "Obsidian: Insert Link to Current Selected Word"
+        },
+        {
+          "keys": "CTRL + SHIFT + K",
+          "description": "Obsidian: Unfold All Headings"
+        },
+        {
+          "keys": "CTRL + SHIFT + J",
+          "description": "Obsidian: Fold All Headings"
+        },
+        {
+          "keys": "CTRL + SHIFT + V",
+          "description": "Obsidian: Toggle Reading View"
+        },
+        {
+          "keys": "CTRL + SHIFT + P",
+          "description": "Obsidian: Toggle Pin"
+        },
+        {
+          "keys": "CTRL + SHIFT + ,",
+          "description": "Obsidian: Toggle Sidebar Left"
+        },
+        {
+          "keys": "CTRL + SHIFT + .",
+          "description": "Obsidian: Toggle Sidebar Right"
+        },
+        {
+          "keys": "CTRL + SHIFT + B",
+          "description": "Obsidian: Bookmark Current Page"
+        },
+        {
+          "keys": "CTRL + SHIFT + C",
+          "description": "Obsidian: Close All Other Tabs"
+        },
+        {
+          "keys": "CTRL + SHIFT + R",
+          "description": "Obsidian: Reveal File in Navigation"
+        },
+        {
+          "keys": "CTRL + SHIFT + O",
+          "description": "Obsidian: Open Outline"
+        },
+        {
+          "keys": "ALT + ENTER",
+          "description": "Obsidian: Open Link Under Cursor"
+        },
+        {
+          "keys": "ALT + 1-5",
+          "description": "Obsidian: Set Heading (1-5)"
+        },
+        {
+          "keys": "CTRL + SHIFT + I",
+          "description": "Obsidian 'Plugin': Inser Icon to Current File"
+        },
+        {
+          "keys": "CTRL + .",
+          "description": "Obsidian 'Plugin': Toggle Tasks Done/Undone"
+        },
+        {
+          "keys": "CTRL + SHIFT + T",
+          "description": "Obsidian 'Plugin': Search Tasks"
+        },
+        {
+          "keys": "CTRL + SHIFT + A",
+          "description": "Obsidian 'Plugin': Quick Add"
+        }
+      ]
     }
   ]
 }
