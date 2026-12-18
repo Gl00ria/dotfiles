@@ -72,6 +72,13 @@ Scope { // Scope
                 implicitWidth: Math.min((cheatsheetRoot.screen?.width ?? 1000) * 0.72, 1100)
                 implicitHeight: Math.min((cheatsheetRoot.screen?.height ?? 700) * 0.75, 800)
 
+                WindowGlass {
+                    anchors.fill: parent
+                    glassEnabled: (parent?.color.a ?? 0) > 0
+                    cardRadius: parent?.radius ?? 0
+                    tint: parent?.color ?? 'transparent'
+                }
+
                 Keys.onPressed: event => { // Esc to close
                     if (event.key === Qt.Key_Escape) {
                         cheatsheetRoot.hide();
