@@ -89,6 +89,7 @@ hl.bind(
 -- Apps
 --
 hl.bind("SUPER + K", hl.dsp.exec_cmd(terminal), { description = "Apps: Terminal" })
+hl.bind("SUPER + SHIFT + K", hl.dsp.exec_cmd("tern quick"), { description = "Apps: Quick terminal" })
 hl.bind("SUPER + B", hl.dsp.exec_cmd(browser), { description = "Apps: Browser" })
 hl.bind("SUPER + E", hl.dsp.exec_cmd(fileManager), { description = "Apps: File manager" })
 hl.bind("SUPER + O", hl.dsp.exec_cmd(notesApp), { description = "Apps: Obsidian" })

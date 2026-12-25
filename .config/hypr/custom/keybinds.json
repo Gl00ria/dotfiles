@@ -127,6 +127,11 @@
           "action": "~/.config/hypr/hyprland/scripts/launch_first_available.sh 'kitty -1' 'foot' 'alacritty' 'wezterm' 'konsole' 'kgx' 'uxterm' 'xterm'"
         },
         {
+          "keys": "SUPER + SHIFT + K",
+          "description": "Quick Terminal",
+          "action": "tern quick"
+        },
+        {
           "keys": "SUPER + B",
           "description": "Browser",
           "action": "~/.config/hypr/hyprland/scripts/launch_first_available.sh 'firefox' 'brave' 'google-chrome-stable' 'zen-browser' 'chromium' 'microsoft-edge-stable' 'opera' 'librewolf'"
@@ -631,6 +636,187 @@
       ]
     },
     {
+      "name": "Tern",
+      "binds": [
+        {
+          "keys": "Prefix + :",
+          "description": "Tern: Command Palatte"
+        },
+        {
+          "keys": "Prefix + C",
+          "description": "Tern: New Tab"
+        },
+        {
+          "keys": "Prefix + N",
+          "description": "Tern: New Window"
+        },
+        {
+          "keys": "Prefix + Space",
+          "description": "Tern: List/Switch Sessions"
+        },
+        {
+          "keys": "Prefix + $",
+          "description": "Tern: Rename Session"
+        },
+        {
+          "keys": "Prefix + <",
+          "description": "Tern: Previous Tab"
+        },
+        {
+          "keys": "Prefix + >",
+          "description": "Tern: Next Tab"
+        },
+        {
+          "keys": "CTRL + SHIFT + .",
+          "description": "Tern: Move Tab Right"
+        },
+        {
+          "keys": "CTRL + SHIFT + ,",
+          "description": "Tern: Move Tab Left"
+        },
+        {
+          "keys": "Prefix + X",
+          "description": "Tern: Close Tab"
+        },
+        {
+          "keys": "Prefix + U",
+          "description": "Tern: Re-Open Closed Tab"
+        },
+        {
+          "keys": "Prefix + ,",
+          "description": "Tern: Rename Pane"
+        },
+        {
+          "keys": "Prefix + ;",
+          "description": "Tern: Split Vertical"
+        },
+        {
+          "keys": "Prefix + -",
+          "description": "Tern: Split Horizontal"
+        },
+        {
+          "keys": "Prefix + H",
+          "description": "Tern: Focus Pane Left"
+        },
+        {
+          "keys": "Prefix + J",
+          "description": "Tern: Focus Pane Down"
+        },
+        {
+          "keys": "Prefix + K",
+          "description": "Tern: Focus Pane UP"
+        },
+        {
+          "keys": "Prefix + L",
+          "description": "Tern: Focus Pane Right"
+        },
+        {
+          "keys": "Prefix + SHIFT + A",
+          "description": "Tern: Open Agent"
+        },
+        {
+          "keys": "Prefix + SHIFT + B",
+          "description": "Tern: Open Browser"
+        },
+        {
+          "keys": "Prefix + SHIFT + G",
+          "description": "Tern: Open Git"
+        },
+        {
+          "keys": "Prefix + SHIFT + F",
+          "description": "Tern: Open File Browser"
+        },
+        {
+          "keys": "Prefix + SHIFT + T",
+          "description": "Tern: Open Task Manager"
+        },
+        {
+          "keys": "Prefix + SHIFT + Q AND (CTRL + SHIFT + Q)",
+          "description": "Tern: Close Block"
+        },
+        {
+          "keys": "Prefix + W",
+          "description": "Tern: Show Wrokspaces"
+        },
+        {
+          "keys": "Prefix + SHIFT + E",
+          "description": "Tern: Show/Hide Files Bar"
+        },
+        {
+          "keys": "F12",
+          "description": "Tern: Inspect Page"
+        },
+        {
+          "keys": "Prefix + Z",
+          "description": "Tern: Zoom"
+        },
+        {
+          "keys": "Prefix + SHIFT + J",
+          "description": "Tern: Resize DOWN"
+        },
+        {
+          "keys": "Prefix + SHIFT + K",
+          "description": "Tern: Resize UP"
+        },
+        {
+          "keys": "Prefix + SHIFT + L",
+          "description": "Tern: Resize RIGHT"
+        },
+        {
+          "keys": "Prefix + SHIFT + H",
+          "description": "Tern: Resize LEFT"
+        },
+        {
+          "keys": "Prefix + SHIFT + =",
+          "description": "Tern: Even Out Splits"
+        },
+        {
+          "keys": "Prefix + CTRL + J",
+          "description": "Tern: Move Pane DOWN"
+        },
+        {
+          "keys": "Prefix + CTRL + K",
+          "description": "Tern: Move Pane UP"
+        },
+        {
+          "keys": "Prefix + CTRL + L",
+          "description": "Tern: Move Pane RIGHT"
+        },
+        {
+          "keys": "Prefix + CTRL + H",
+          "description": "Tern: Move Pane LEFT"
+        },
+        {
+          "keys": "Prefix + SHIFT + P",
+          "description": "Tern: Park Pane"
+        },
+        {
+          "keys": "Prefix + SHIFT + ?",
+          "description": "Tern: View Parked Panes"
+        },
+        {
+          "keys": "Prefix + SHIFT + 1",
+          "description": "Tern: Move Pane to Tab"
+        },
+        {
+          "keys": "Prefix + SHIFT + 2",
+          "description": "Tern: Move Pane to Session"
+        },
+        {
+          "keys": "Prefix + CTRL + V",
+          "description": "Tern: Open Scrollback in nvim"
+        },
+        {
+          "keys": "Prefix + SHIFT + V",
+          "description": "Tern: Toggle Vim Mode"
+        },
+        {
+          "keys": "Prefix + SHIFT + |",
+          "description": "Tern: Change Editor Layout"
+        }
+      ]
+    },
+    {
       "name": "TuiOS",
       "binds": [
         {
@@ -1068,16 +1254,8 @@
           "description": "Obsidian: Reveal File in Navigation"
         },
         {
-          "keys": "CTRL + SHIFT + O",
-          "description": "Obsidian: Open Outline"
-        },
-        {
           "keys": "ALT + ENTER",
           "description": "Obsidian: Open Link Under Cursor"
-        },
-        {
-          "keys": "ALT + 1-5",
-          "description": "Obsidian: Set Heading (1-5)"
         },
         {
           "keys": "CTRL + SHIFT + I",
@@ -1094,6 +1272,10 @@
         {
           "keys": "CTRL + SHIFT + A",
           "description": "Obsidian 'Plugin': Quick Add"
+        },
+        {
+          "keys": "CTRL + SHIFT + W",
+          "description": "Obsidian 'Plugin': Open Workspace Switcher"
         }
       ]
     }
